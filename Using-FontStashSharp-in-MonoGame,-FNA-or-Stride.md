@@ -11,7 +11,7 @@ There are two ways of referencing FontStashSharp in the project:
     
     c. Add src/XNA/FontStashSharp.{Engine}.csproj to the solution.
 
-      * If FNA is used, then the folder structure is expected to be following: ![Folder Structure](/images/FolderStructure.png)
+      * If FNA is used, then the folder structure is expected to be following: [[images/FolderStructure.png]]
       
 ## Usage
 Following code creates FontSystem from 3 different ttfs and sets atlas size to 1024x1024:
@@ -56,7 +56,7 @@ Now the text could be drawn from the characters of all these ttfs using followin
     }
 ```
 It would render following:
-![](/images/screenshot1.png)
+[[images/screenshot1.png]]
 
 If you want to draw a colored text, then pass array of colors(a color for every rendered character).
 I.e.
@@ -98,20 +98,20 @@ I.e.
     }
 ```
 It would render following:
-![](/images/screenshot2.png)
+[[images/screenshot2.png]]
 
 If you want to draw blurry text, specify blur amount during the creation of the font system:
 ```c#
     _fontSystem = FontSystemFactory.CreateBlurry(GraphicsDevice, 1024, 1024, 2);
 ```
 It would render following:
-![](/images/screenshot3.png)
+[[images/screenshot3.png]]
 
 Similarly stroke amount could be specified:
 ```c#
     _fontSystem = FontSystemFactory.CreateStroked(GraphicsDevice, 1024, 1024, 1);
 ```
 It would render following:
-![](/images/screenshot4.png)
+[[images/screenshot4.png}}
 
 It is possible to provide custom renderer by implementing interface [IFontStashRenderer](https://github.com/rds1983/FontStashSharp/blob/main/src/FontStashSharp/Interfaces/IFontStashRenderer.cs) and providing the implementation to DynamicSpriteFont.DrawText.
