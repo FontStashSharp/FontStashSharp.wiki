@@ -112,6 +112,6 @@ Similarly stroke amount could be specified:
     _fontSystem = FontSystemFactory.CreateStroked(GraphicsDevice, 1024, 1024, 1);
 ```
 It would render following:
-[[images/screenshot4.png}}
+[[images/screenshot4.png]]
 
 It is possible to provide custom renderer by implementing interface [IFontStashRenderer](https://github.com/rds1983/FontStashSharp/blob/main/src/FontStashSharp/Interfaces/IFontStashRenderer.cs) and providing the implementation to DynamicSpriteFont.DrawText.
