@@ -1,15 +1,15 @@
 ## Adding Reference
-There are two ways of referencing FontStashXNA in the project:
+There are two ways of referencing FontStashSharp in the project:
 1. Through nuget(works only for MonoGame and Stride): 
-    * https://www.nuget.org/packages/FontStashXNA.MonoGame/
-    * https://www.nuget.org/packages/FontStashXNA.Stride/
+    * https://www.nuget.org/packages/FontStashSharp.MonoGame/
+    * https://www.nuget.org/packages/FontStashSharp.Stride/
 2. As source code(works for all supported engines):
     
     a. Clone this repo.
     
     b. Execute `git submodule update --init --recursive` within the folder the repo was cloned to.
     
-    c. Add src/FontStashXNA.{Engine}.csproj to the solution.
+    c. Add src/XNA/FontStashSharp.{Engine}.csproj to the solution.
 
       * If FNA is used, then the folder structure is expected to be following: ![Folder Structure](/images/FolderStructure.png)
       
