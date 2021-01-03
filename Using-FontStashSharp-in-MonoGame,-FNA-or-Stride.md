@@ -102,14 +102,14 @@ It would render following:
 
 If you want to draw blurry text, specify blur amount during the creation of the font system:
 ```c#
-    _fontSystem = FontSystemFactory.CreateBlurry(GraphicsDevice, 1024, 1024, 2);
+    _fontSystem = FontSystemFactory.CreateBlurry(GraphicsDevice, 2, 1024, 1024);
 ```
 It would render following:
 [[images/screenshot3.png]]
 
 Similarly stroke amount could be specified:
 ```c#
-    _fontSystem = FontSystemFactory.CreateStroked(GraphicsDevice, 1024, 1024, 1);
+    _fontSystem = FontSystemFactory.CreateStroked(GraphicsDevice, 1, 1024, 1024);
 ```
 It would render following:
 [[images/screenshot4.png]]
