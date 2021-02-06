@@ -121,6 +121,7 @@ It is possible to provide custom renderer by implementing interface [IFontStashR
 
 ## StaticSpriteFont
 FontStashSharp also supports prerendered fonts loaded from [AngelCode BMFont format](https://www.angelcode.com/products/bmfont/).
+
 Example initialization code:
 ```c#
 var fntData = File.ReadAllText("font.fnt");
