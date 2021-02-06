@@ -13,7 +13,7 @@ There are two ways of referencing FontStashSharp in the project:
 
       * If FNA is used, then the folder structure is expected to be following: [[images/FolderStructure.png]]
       
-## Usage
+## Basic Usage
 Following code creates FontSystem from 3 different ttfs and sets atlas size to 1024x1024:
 ```c#
     private SpriteBatch _spriteBatch; 
@@ -44,10 +44,10 @@ Now the text could be drawn from the characters of all these ttfs using followin
         // Render some text
         _spriteBatch.Begin();
 
-        DynamicSpriteFont font18 = _fontSystem.GetFont(18);
+        SpriteFontBase font18 = _fontSystem.GetFont(18);
         _spriteBatch.DrawString(font18, "The quick いろは brown\nfox にほへ jumps over\nt🙌h📦e l👏a👏zy dog", new Vector2(0, 0), Color.White);
 
-        DynamicSpriteFont font30 = _fontSystem.GetFont(30);
+        SpriteFontBase font30 = _fontSystem.GetFont(30);
         _spriteBatch.DrawString(font30, "The quick いろは brown\nfox にほへ jumps over\nt🙌h📦e l👏a👏zy dog", new Vector2(0, 80), Color.Yellow);
 
         _spriteBatch.End();
@@ -58,6 +58,7 @@ Now the text could be drawn from the characters of all these ttfs using followin
 It would render following:
 [[images/screenshot1.png]]
 
+## Colored Text
 If you want to draw a colored text, then pass array of colors(a color for every rendered character).
 I.e.
 ```c#
@@ -89,7 +90,7 @@ I.e.
         // Render some text
         _spriteBatch.Begin();
 
-        DynamicSpriteFont font30 = _fontSystem.GetFont(30);
+        SpriteFontBase font30 = _fontSystem.GetFont(30);
         _spriteBatch.DrawString(font30, "Colored Text", Vector2.Zero, ColoredTextColors);
 
         _spriteBatch.End();
@@ -100,6 +101,7 @@ I.e.
 It would render following:
 [[images/screenshot2.png]]
 
+## Blurry and Stroked Text
 If you want to draw blurry text, specify blur amount during the creation of the font system:
 ```c#
     _fontSystem = FontSystemFactory.CreateBlurry(GraphicsDevice, 2, 1024, 1024);
@@ -114,4 +116,17 @@ Similarly stroke amount could be specified:
 It would render following:
 [[images/screenshot4.png]]
 
+## Custom Renderer
 It is possible to provide custom renderer by implementing interface [IFontStashRenderer](https://github.com/rds1983/FontStashSharp/blob/main/src/FontStashSharp/Interfaces/IFontStashRenderer.cs) and providing the implementation to DynamicSpriteFont.DrawText.
+
+## StaticSpriteFont
+FontStashSharp also supports prerendered fonts loaded from [AngelCode BMFont format](https://www.angelcode.com/products/bmfont/).
+Example initialization code:
+```c#
+var fntData = File.ReadAllText("font.fnt");
+SpriteFontBase font = StaticSpriteFont.FromBMFont(fntData,
+	fileName => File.OpenRead(fileName),
+	GraphicsDevice);
+```
+
+Second parameter is function that opens stream of the image file(that is specified in the loaded fnt) by its name. 
