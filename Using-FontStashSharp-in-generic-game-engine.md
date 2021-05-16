@@ -10,3 +10,4 @@ First one(ITexture2DCreator) is provided during creation of [FontSystem](https:/
 
 # Sample
 [FontStashSharp.Samples.MonoGameBackend](https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.MonoGameBackend) is full example of the FontStashSharp usage in the [MonoGame](https://www.monogame.net/).
+[FontStashSharp.Silk.NET](https://github.com/rds1983/FontStashSharp.Silk.NET) is full example of the FontStashSharp usage in the [Silk.NET](https://github.com/dotnet/Silk.NET).
