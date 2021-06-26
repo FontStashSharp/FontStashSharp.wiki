@@ -1,7 +1,7 @@
 FontStashSharp renders glyphs on demand to the underlying texture atlas.
 Which means when a glyph with the specified codepoint and the size is being rendered for the first time, the texture atlas is being updated with it.
 
-This animation demonstrates how the texture atlas is being updated during the run-time:
+This animation demonstrates how a sample texture atlas is being updated during the run-time:
 [[images/TextureAtlas.gif]]
 
 If there's no more place on the texture atlas, then the new one is being created. `FontSystem` has special event `CurrentAtlasFull` that is fired, when that happens. 
