@@ -28,7 +28,7 @@ Following code creates FontSystem from 3 different ttfs and sets atlas size to 1
         // Create a new SpriteBatch, which can be used to draw textures.
         _spriteBatch = new SpriteBatch(GraphicsDevice);
 
-        _fontSystem = FontSystemFactory.Create(GraphicsDevice, 1024, 1024);
+        _fontSystem = new FontSystem();
         _fontSystem.AddFont(File.ReadAllBytes(@"Fonts/DroidSans.ttf"));
         _fontSystem.AddFont(File.ReadAllBytes(@"Fonts/DroidSansJapanese.ttf"));
         _fontSystem.AddFont(File.ReadAllBytes(@"Fonts/Symbola-Emoji.ttf"));
@@ -104,14 +104,24 @@ It would render following:
 ## Blurry and Stroked Text
 If you want to draw blurry text, specify blur amount during the creation of the font system:
 ```c#
-    _fontSystem = FontSystemFactory.CreateBlurry(GraphicsDevice, 2, 1024, 1024);
+    var settings = new FontSystemSettings
+    {
+      Effect = FontSystemEffect.Blurry,
+      EffectAmount = 1,
+    };
+    _fontSystem = new FontSystem(settings);
 ```
 It would render following:
 [[images/screenshot3.png]]
 
 Similarly stroke amount could be specified:
 ```c#
-    _fontSystem = FontSystemFactory.CreateStroked(GraphicsDevice, 1, 1024, 1024);
+    var settings = new FontSystemSettings
+    {
+      Effect = FontSystemEffect.Stroked,
+      EffectAmount = 1,
+    };
+    _fontSystem = new FontSystem(settings);
 ```
 It would render following:
 [[images/screenshot4.png]]
