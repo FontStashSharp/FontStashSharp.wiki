@@ -7,5 +7,5 @@
 Following image demonstrates difference in rendering of 4x scaled text with the different parameters set.
 [[images/Scaling.png]]
 
-Sample link: https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.Scaling
+Link to the sample source: https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.Scaling
 
