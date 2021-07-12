@@ -127,7 +127,7 @@ It would render following:
 [[images/screenshot4.png]]
 
 ## Custom Renderer
-It is possible to provide custom renderer by implementing interface [IFontStashRenderer](https://github.com/rds1983/FontStashSharp/blob/main/src/FontStashSharp/Interfaces/IFontStashRenderer.cs) and providing the implementation to DynamicSpriteFont.DrawText.
+It is possible to provide custom renderer by implementing interface [IFontStashRenderer](https://github.com/rds1983/FontStashSharp/blob/main/src/FontStashSharp/Interfaces/IFontStashRenderer.cs) and providing the implementation to SpriteFontBase.DrawText.
 
 ## StaticSpriteFont
 FontStashSharp also supports prerendered fonts loaded from [AngelCode BMFont format](https://www.angelcode.com/products/bmfont/).
