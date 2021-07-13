@@ -4,4 +4,4 @@
 
 [[How To Make Fonts Sharper And Better At Scaling]]
 
-[[How To Use Existing Texture As Texture Atlas]]
+[[How To Use Existing Texture As Font Glyphs Atlas]]
