@@ -2,7 +2,7 @@ By default, FontStashSharp uses [StbTrueTypeSharp](https://github.com/StbSharp/S
 Two things are required for that:
 1. Native freetype6.dll. win64 version of it could be acquired here: https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.CustomRasterizers
 
-Add freetype6 to the project and set "Copy to Output Directory" to "Copy if newer".
+  Add freetype6 to the project and set "Copy to Output Directory" to "Copy if newer".
 
 2. Following initialization code:
 ```c#
