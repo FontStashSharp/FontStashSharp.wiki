@@ -13,6 +13,7 @@ Add it to the project and set "Copy to Output Directory" to "Copy if newer".
   FontSystem fontSystem = new FontSystem(fontSettings);
 ```
 
-See also [FontStashSharp.Samples.CustomRasterizers](https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.CustomRasterizers)
+See also [FontStashSharp.Samples.CustomRasterizers sample](https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.CustomRasterizers)
+
 It demonstrates usage of 3 types of font rasterizers:
 [[images/CustomRasterizers.png]]
