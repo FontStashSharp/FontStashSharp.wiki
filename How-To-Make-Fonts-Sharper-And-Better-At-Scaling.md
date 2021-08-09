@@ -4,8 +4,9 @@
 
 `KernelWidth`/`KernelHeight`(default value is 0) are passed to stb_truetype methods `stbtt__h_prefilter`/`stbtt__v_prefilter`.
 
-Following image demonstrates difference in rendering of 4x scaled text with the different parameters set.
+Empirically it's discovered that - setting all three properties `FontResolutionFactor`, `KernelWidth` and `KernelHeight` to 2 - would result in fonts becoming way better at scaling.
+
+Also there's a sample [FontStashSharp.Samples.Scaling](https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.Scaling), which could be used to tune those properties:
 [[images/Scaling.png]]
 
-Link to the sample source: https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.Scaling
 
