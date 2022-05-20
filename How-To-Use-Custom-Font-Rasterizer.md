@@ -12,7 +12,5 @@ The implementation should be passed to the FontSystemSettings then using followi
   FontSystem fontSystem = new FontSystem(fontSettings);
 ```
 
-See also [FontStashSharp.Samples.CustomRasterizers sample](https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.CustomRasterizers)
-
-It demonstrates usage of 3 types of font rasterizers:
+The [FontStashSharp.Samples.CustomRasterizers sample](https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.CustomRasterizers) demonstrates usage of 3 font rasterizers: StbTrueTypeSharp(default), FreeType and SixLabors.Fonts.
 [[images/CustomRasterizers.png]]
