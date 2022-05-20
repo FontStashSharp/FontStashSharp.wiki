@@ -6,4 +6,4 @@
 
 [[How To Use Existing Texture As Font Glyphs Atlas]]
 
-[[How To Use FreeType Rasterizer]]
+[[How To Use Custom Font Rasterizer]]
