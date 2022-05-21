@@ -125,19 +125,3 @@ Similarly stroke amount could be specified:
 ```
 It would render following:
 [[images/screenshot4.png]]
-
-## Custom Renderer
-It is possible to provide custom renderer by implementing interface [IFontStashRenderer](https://github.com/rds1983/FontStashSharp/blob/main/src/FontStashSharp/Interfaces/IFontStashRenderer.cs) and providing the implementation to SpriteFontBase.DrawText.
-
-## StaticSpriteFont
-FontStashSharp also supports prerendered fonts loaded from [AngelCode BMFont format](https://www.angelcode.com/products/bmfont/).
-
-Example initialization code:
-```c#
-var fntData = File.ReadAllText("font.fnt");
-SpriteFontBase font = StaticSpriteFont.FromBMFont(fntData,
-	fileName => File.OpenRead(fileName),
-	GraphicsDevice);
-```
-
-Second parameter is function that opens stream of the image file(that is specified in the loaded fnt) by its name. 
