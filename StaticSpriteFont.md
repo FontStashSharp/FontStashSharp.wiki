@@ -9,4 +9,4 @@ SpriteFontBase font = StaticSpriteFont.FromBMFont(fntData,
 	GraphicsDevice);
 ```
 
-Second parameter is function that opens stream of the image file(that is specified in the loaded fnt) by its name.
+Sample: [FontStashSharp.Samples.StaticSpriteFont](https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.StaticSpriteFont)
