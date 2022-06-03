@@ -13,6 +13,7 @@ Additional rasterizers are available in the separate assemblies: [FontStashSharp
 
   FontSystem fontSystem = new FontSystem(fontSettings);
 ```
+3. You might also need to explicitly specify the platform bitness, since the rasterizer uses the native lib.
 
 ### Using FontStashSharp.Rasterizers.SixLabors.Fonts
 1. Add reference to [FontStashSharp.Rasterizers.SixLabors.Fonts](https://www.nuget.org/packages/FontStashSharp.Rasterizers.SixLabors.Fonts/)
