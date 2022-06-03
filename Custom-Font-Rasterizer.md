@@ -1,5 +1,6 @@
 ### Overview
 By default, FontStashSharp uses [StbTrueTypeSharp](https://github.com/StbSharp/StbTrueTypeSharp) for the font loading & rasterization.
+
 Additional rasterizers are available in the separate assemblies: [FontStashSharp.Rasterizers.FreeType](https://www.nuget.org/packages/FontStashSharp.Rasterizers.FreeType/) and [FontStashSharp.Rasterizers.SixLabors.Fonts](https://www.nuget.org/packages/FontStashSharp.Rasterizers.SixLabors.Fonts/).
 
 ### Using FontStashSharp.Rasterizers.FreeType
