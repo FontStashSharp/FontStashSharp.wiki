@@ -12,7 +12,7 @@ IFontStashRenderer renders data to XNA-like SpriteBatch.
 [FontStashSharp.Samples.MonoGameBackend](https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.MonoGameBackend) is full example of that interface implementation.
 
 # IFontStashRenderer2
-IFontStashRenderer renders data to the raw vertex data.
+IFontStashRenderer2 renders the raw vertex data.
 There are two samples demonstrating implementation of that interface:
 1. [FontStashSharp.Samples.OpenTK](https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.OpenTK)
 2. [FontStashSharp.Samples.Silk.NET](https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.Silk.NET)
