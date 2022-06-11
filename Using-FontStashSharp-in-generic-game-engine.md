@@ -2,10 +2,16 @@
 https://www.nuget.org/packages/FontStashSharp/
 
 # Usage
-In order to use FontStashSharp you need to provide implementations of 2 interfaces: 
-1. [ITexture2DManager](https://github.com/rds1983/FontStashSharp/blob/main/src/FontStashSharp/Interfaces/ITexture2DManager.cs)
-2. [IFontStashRenderer](https://github.com/rds1983/FontStashSharp/blob/main/src/FontStashSharp/Interfaces/IFontStashRenderer.cs)
+In order to use FontStashSharp you need to provide an implementation for any of two interfaces: 
+1. [IFontStashRenderer](https://github.com/rds1983/FontStashSharp/blob/main/src/FontStashSharp/Interfaces/IFontStashRenderer.cs)
+2. [IFontStashRenderer2](https://github.com/rds1983/FontStashSharp/blob/main/src/FontStashSharp/Interfaces/IFontStashRenderer2.cs)
 
-# Sample
-[FontStashSharp.Samples.MonoGameBackend](https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.MonoGameBackend) is full example of the FontStashSharp usage in the [MonoGame](https://www.monogame.net/).
-[FontStashSharp.Silk.NET](https://github.com/rds1983/FontStashSharp.Silk.NET) is full example of the FontStashSharp usage in the [Silk.NET](https://github.com/dotnet/Silk.NET).
+# IFontStashRenderer
+IFontStashRenderer renders data to XNA-like SpriteBatch.
+[FontStashSharp.Samples.MonoGameBackend](https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.MonoGameBackend) is full example of that interface implementation.
+
+# IFontStashRenderer2
+IFontStashRenderer renders data to the raw vertex data.
+There are two samples demonstrating implementation of that interface:
+[FontStashSharp.Samples.OpenTK](https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.OpenTK)
+[FontStashSharp.Samples.Silk.NET](https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.Silk.NET)
