@@ -3,7 +3,16 @@ https://www.nuget.org/packages/FontStashSharp/
 
 # Usage
 In order to use FontStashSharp you need to provide an implementation for any of two interfaces: 
-1. [IRenderer](https://github.com/rds1983/NvgSharp/blob/master/src/NvgSharp/IRenderer.cs)
+1. [IFontStashRenderer](https://github.com/rds1983/FontStashSharp/blob/main/src/FontStashSharp/Interfaces/IFontStashRenderer.cs)
+2. [IFontStashRenderer2](https://github.com/rds1983/FontStashSharp/blob/main/src/FontStashSharp/Interfaces/IFontStashRenderer2.cs)
 
-# Sample
-[NvgSharp.Samples.Silk.NET](https://github.com/rds1983/NvgSharp/tree/master/samples/NvgSharp.Samples.Silk.NET) demonstrates usage of NvgSharp in [Silk.NET](https://github.com/dotnet/Silk.NET)
+# IFontStashRenderer
+IFontStashRenderer renders data to XNA-like SpriteBatch.
+
+[FontStashSharp.Samples.MonoGameBackend](https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.MonoGameBackend) is full example of that interface implementation.
+
+# IFontStashRenderer2
+IFontStashRenderer2 renders the raw vertex data.
+There are two samples demonstrating implementation of that interface:
+1. [FontStashSharp.Samples.OpenTK](https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.OpenTK)
+2. [FontStashSharp.Samples.Silk.NET](https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.Silk.NET)
