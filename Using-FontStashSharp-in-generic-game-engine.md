@@ -1,4 +1,4 @@
-# Installation
+# Adding Reference
 https://www.nuget.org/packages/FontStashSharp/
 
 # Usage
