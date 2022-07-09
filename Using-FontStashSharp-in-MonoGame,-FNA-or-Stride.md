@@ -1,17 +1,11 @@
-## Adding Reference
-There are two ways of referencing FontStashSharp in the project:
-1. Through nuget(works only for MonoGame and Stride): 
-    * https://www.nuget.org/packages/FontStashSharp.MonoGame/
-    * https://www.nuget.org/packages/FontStashSharp.Stride/
-2. As source code(works for all supported engines):
-    
-    a. Clone this repo.
-    
-    b. Execute `git submodule update --init --recursive` within the folder the repo was cloned to.
-    
-    c. Add src/XNA/FontStashSharp.{Engine}.csproj to the solution.
+## Adding Reference in MonoGame
+https://www.nuget.org/packages/FontStashSharp.MonoGame/
 
-      * If FNA is used, then the folder structure is expected to be following: [[images/FolderStructure.png]]
+## Adding Reference in FNA
+There are two ways of referencing FontStashSharp in the project:
+1. Clone this repo.
+2. Add src/XNA/FontStashSharp.FNA.csproj or src/XNA/FontStashSharp.FNA.Core.csproj to the solution.
+3. Tthe folder structure is expected to be following: [[images/FolderStructure.png]]
       
 ## Basic Usage
 Following code creates FontSystem from 3 different ttfs and sets atlas size to 1024x1024:
