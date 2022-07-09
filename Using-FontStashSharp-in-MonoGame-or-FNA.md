@@ -7,7 +7,7 @@ https://www.nuget.org/packages/FontStashSharp.MonoGame/
 3. The overall folder structure is expected to be following: [[images/FolderStructure.png]]
       
 ## Basic Usage
-Following code creates FontSystem from 3 different ttfs and sets atlas size to 1024x1024:
+Following code creates FontSystem from 3 different ttfs:
 ```c#
     private SpriteBatch _spriteBatch; 
     private FontSystem _fontSystem;
