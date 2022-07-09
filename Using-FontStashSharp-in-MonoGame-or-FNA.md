@@ -4,7 +4,7 @@ https://www.nuget.org/packages/FontStashSharp.MonoGame/
 ## Adding Reference in FNA
 1. Clone this repo.
 2. Add src/XNA/FontStashSharp.FNA.csproj or src/XNA/FontStashSharp.FNA.Core.csproj to the solution.
-3. Tthe folder structure is expected to be following: [[images/FolderStructure.png]]
+3. The overall folder structure is expected to be following: [[images/FolderStructure.png]]
       
 ## Basic Usage
 Following code creates FontSystem from 3 different ttfs and sets atlas size to 1024x1024:
