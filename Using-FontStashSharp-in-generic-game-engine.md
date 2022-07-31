@@ -10,7 +10,9 @@ In order to use FontStashSharp you need to provide an implementation for any of 
 # IFontStashRenderer
 IFontStashRenderer renders data to XNA-like SpriteBatch.
 
-[FontStashSharp.Samples.MonoGameBackend](https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.MonoGameBackend) is full example of that interface implementation.
+There are two samples demonstrating implementation of that interface:
+1. [FontStashSharp.Samples.MonoGameBackend](https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.MonoGameBackend)
+2. [FontStashSharp.Samples.Silk.NET.TrippyGL](https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.Silk.NET.TrippyGL)
 
 # IFontStashRenderer2
 IFontStashRenderer2 renders the raw vertex data.
