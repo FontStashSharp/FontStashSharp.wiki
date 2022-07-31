@@ -1,4 +1,5 @@
 # Adding Reference
+There's engine agnostic version of FontStashStash available at nuget:
 https://www.nuget.org/packages/FontStashSharp/
 
 # Usage
