@@ -16,6 +16,7 @@ There are two samples demonstrating implementation of that interface:
 
 # IFontStashRenderer2
 IFontStashRenderer2 renders the raw vertex data.
+
 There are two samples demonstrating implementation of that interface:
 1. [FontStashSharp.Samples.OpenTK](https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.OpenTK)
 2. [FontStashSharp.Samples.Silk.NET](https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.Silk.NET)
