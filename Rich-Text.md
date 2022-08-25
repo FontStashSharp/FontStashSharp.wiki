@@ -10,3 +10,6 @@ The following code demonstrates it's basic usage:
   };
 ```
 ### Commands
+Name|Description|Examples
+----|-----------|--------
+\c[color]|Changes the current color|\c[red] or \c[#ff123456]
