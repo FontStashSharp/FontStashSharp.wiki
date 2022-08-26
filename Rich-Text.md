@@ -1,6 +1,7 @@
 ### Basic Usage
 FontStashSharp supports simple rich text functionality through special class RichTextLayout.
-The following code demonstrates it's creation with text that has one simple command '/n'(line break):
+
+The following code demonstrates it's basic usage with text that has one simple command '/n'(line break):
 ```c#
   var rtl = new RichTextLayout
   {
