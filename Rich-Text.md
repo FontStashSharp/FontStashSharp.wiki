@@ -23,6 +23,7 @@ Use property RichTextLayout.Size to find out the size in pixels of the rendered 
 Following chapter lists all supported commands. Later chapters would describe each in details.
 Name|Description|Examples
 ----|-----------|--------
+//|Symbol '/'|
 /c[_color_]|Changes the current color|/c[red] or /c[#ff123456]
 /f[_fontString_]|Changes the current font|/f[arialbd.ttf,32]
 /fd|Changes the current font to default(to RichTextLayout.Font)|
