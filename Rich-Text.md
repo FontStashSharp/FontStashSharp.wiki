@@ -13,9 +13,18 @@ Now it could be rendered using following code:
   _formattedText.Draw(_spriteBatch, position, Color.White);
 ```
 Which would result in this:
-![image](https://user-images.githubusercontent.com/1057289/186985902-ee055131-d88e-47db-8562-0f32dc2a847d.png)
+
+![image](https://user-images.githubusercontent.com/1057289/186985999-97502ff8-f848-48bc-87ce-7dff45ba15f6.png)
 
 ### Commands
+Following chapter lists all supported commands. Later chapters would describe each in details.
 Name|Description|Examples
 ----|-----------|--------
-\c[color]|Changes the current color|\c[red] or \c[#ff123456]
+/c[_color_]|Changes the current color|/c[red] or /c[#ff123456]
+/f[_fontString_]|Changes the current font|/f[arialbd.ttf,32]
+/fd|Changes the current font to default(to RichTextLayout.Font)|
+/i[_imageString_]|Inserts an image|/i[image.png]
+/n|Line break|
+/s[_size_]|Insert a space with size specified in pixels|/s[100]
+/v[_offset_]|Sets the vertical offset in pixels|/v[-10]
+/vd|Sets the vertical offset to zero|
