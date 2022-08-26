@@ -16,6 +16,8 @@ Which would result in this:
 
 ![image](https://user-images.githubusercontent.com/1057289/186985999-97502ff8-f848-48bc-87ce-7dff45ba15f6.png)
 
+Use property RichTextLayout.Size to find out the size in pixels of the rendered rich text.
+
 ### Commands
 Following chapter lists all supported commands. Later chapters would describe each in details.
 Name|Description|Examples
