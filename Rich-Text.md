@@ -42,7 +42,7 @@ I.e. if we pass the following text to RichTextLayout:
   This is /c[red]colored /c[#00f0fa]ext, /cdcolor could be set either /c[lightGreen]by name or /c[#fa9000ff]by hex code.
 ```
 
-It would render this:
+It would render this(if the default color passed to RichTextLayout.Draw is white):
 
 ![image](https://user-images.githubusercontent.com/1057289/187017865-5f61bd6c-6686-4970-9975-b07a9940df81.png)
 
