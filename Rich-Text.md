@@ -39,11 +39,11 @@ Command '/c[_color_]' changes the current color. The '_color_' could be either c
 
 I.e. if we pass the following text to RichTextLayout: 
 ```
-  This is /c[red]colored /c[#00f0fa]ext, /c[white]color could be set either /c[lightGreen]by name or /c[#fa9000ff]by hex code.
+  This is /c[red]colored /c[#00f0fa]ext, /cdcolor could be set either /c[lightGreen]by name or /c[#fa9000ff]by hex code.
 ```
 
 It would render this:
 
-![image](https://user-images.githubusercontent.com/1057289/187017696-61e7e6c9-c733-4567-a0f4-5d4b8326beec.png)
+![image](https://user-images.githubusercontent.com/1057289/187017865-5f61bd6c-6686-4970-9975-b07a9940df81.png)
 
 
