@@ -20,7 +20,7 @@ Which would result in this:
 Use property RichTextLayout.Size to find out the size in pixels of the rendered rich text.
 
 ### Commands
-Following chapter lists all supported commands. Later chapters would describe each in details.
+Following chapter lists all supported commands. Later chapters would describe each in the detail.
 Name|Description|Examples
 ----|-----------|--------
 //|Symbol '/'|
