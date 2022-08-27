@@ -34,8 +34,10 @@ Name|Description|Examples
 /v[_offset_]|Sets the vertical offset in pixels|/v[-10]
 /vd|Sets the vertical offset to zero|
 
-### Command '/c'
-Command '/c[_color_]' changes the current color. The '_color_' could be either color name or its hex code(in RGB or RGBA format). In latter case, it should be preceded by symbol '#'.
+### Commands '/c' and '/cd'
+Command '/c[_color_]' changes the current color. The '_color_' could be either color name or its hex code(in RGB or RGBA format). In latter case, it should be preceded by symbol '#'. 
+
+Command '/cd' changes the color back to the default, one that is passed to the RichTextLayout.Draw method.
 
 I.e. if we pass the following text to RichTextLayout: 
 ```
