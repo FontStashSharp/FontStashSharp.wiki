@@ -51,7 +51,7 @@ It would render this(if the default color passed to RichTextLayout.Draw is white
 ### Commands '/f' and '/fd'
 Command '/f[_fontString_]' changes the current font. The '_fontString_' argument should be parsed by the developer. That is archieved by implementing a handler function that accepts string argument and returns value of type SpriteFontBase. The function should be assigned to static property RichTextDefaults.FontResolver.
 
-I.e. following code implements the font resolver - that parses the font file name and size separated by the comma - and creates the font:
+I.e. following code implements the font resolver - that parses the font file name and size separated by the comma - and creates the font from "C:\Windows\Fonts":
 ```c#
 RichTextDefaults.FontResolver = p =>
 {
@@ -96,6 +96,41 @@ E=mc/v[-8]2/n/vdMass–energy equivalence.
 It would render following:
 
 ![image](https://user-images.githubusercontent.com/1057289/187046648-aa99d4d3-2add-42da-9210-59d57b171fd9.png)
+
+### Command '/i'
+Command '/i[_imageString_]' inserts an image. Similarly to handling fonts, it's the developer responsibility to implement the image resolver function, which accepts string and returns object of type [IRenderable](https://github.com/FontStashSharp/FontStashSharp/blob/main/src/FontStashSharp/RichText/IRenderable.cs). The function should be assigned to the static property RichTextDefaults.ImageResolver.
+
+There's class [TextureFragment](https://github.com/FontStashSharp/FontStashSharp/blob/main/src/FontStashSharp/RichText/TextureFragment.cs) that implements IRenderable by simply rendering fragment of the texture.
+
+Hence the sample implementation of the image resolver could look like this:
+```c#
+RichTextDefaults.ImageResolver = p =>
+{
+	Texture2D texture;
+
+	// _textureCache is field of type Dictionary<string, Texture2D>
+	// it is used to cache textures
+	if (!_textureCache.TryGetValue(p, out texture))
+	{
+		using (var stream = File.OpenRead(@"D:\Temp\DCSSTiles\dngn\trees\" + p))
+		{
+			texture = Texture2D.FromStream(GraphicsDevice, stream);
+		}
+
+		_textureCache[p] = texture;
+	}
+
+	return new TextureFragment(texture);
+};
+```
+
+If we pass the following text to RichTextLayout:
+```
+A small tree: /i[mangrove1.png]
+```
+
+It would render following:
+
 
 
 
