@@ -25,6 +25,7 @@ Name|Description|Examples
 ----|-----------|--------
 //|Symbol '/'|
 /c[_color_]|Changes the current color|/c[red] or /c[#ff123456]
+/cd|Changes the current color back to default(one that is passed to the RichTextLayout.Draw method)|
 /f[_fontString_]|Changes the current font|/f[arialbd.ttf,32]
 /fd|Changes the current font to default(to RichTextLayout.Font)|
 /i[_imageString_]|Inserts an image|/i[image.png]
