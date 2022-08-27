@@ -130,6 +130,7 @@ A small tree: /i[mangrove1.png]
 ```
 
 It would render following:
+
 ![image](https://user-images.githubusercontent.com/1057289/187050661-671661dc-14e3-4888-a0e2-d6ecd18eaf27.png)
 
 Images take into account '/v' command, but ignore '/c' command. Hence if pass following text:
@@ -138,6 +139,7 @@ A small /c[red]tree: /v[8]/i[mangrove1.png]
 ```
 
 It would render this:
+
 ![image](https://user-images.githubusercontent.com/1057289/187050712-bd9d69fe-29ad-42fd-99e6-f9fb63601f78.png)
 
 
