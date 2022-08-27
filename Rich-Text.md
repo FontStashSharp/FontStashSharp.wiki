@@ -48,7 +48,7 @@ It would render this(if the default color passed to RichTextLayout.Draw is white
 
 ![image](https://user-images.githubusercontent.com/1057289/187017865-5f61bd6c-6686-4970-9975-b07a9940df81.png)
 
-### Commands '/f' and 'fd'
+### Commands '/f' and '/fd'
 Command '/f[_fontString_]' changes the current font. The '_fontString_' argument should be parsed by the developer. That is archieved by implementing a handler function that accepts string argument and returns value of type SpriteFontBase. The function should be assigned to static property RichTextDefaults.FontResolver.
 
 I.e. following code implements the font resolver - that parses the font file name and size separated by the comma - and creates the font:
