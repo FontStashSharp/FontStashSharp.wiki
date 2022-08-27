@@ -32,3 +32,17 @@ Name|Description|Examples
 /s[_size_]|Insert a space with size specified in pixels|/s[100]
 /v[_offset_]|Sets the vertical offset in pixels|/v[-10]
 /vd|Sets the vertical offset to zero|
+
+### Command '/c'
+Command '/c[_color_]' changes the current color. The '_color_' could be either color name or its hex code(in RGB or RGBA format). In latter case, it should be preceded by symbol '#'.
+
+I.e. if we pass the following text to RichTextLayout: 
+```
+  This is /c[red]colored /c[#00f0fa]ext, /c[white]color could be set either /c[lightGreen]by name or /c[#fa9000ff]by hex code.
+```
+
+It would render this:
+
+![image](https://user-images.githubusercontent.com/1057289/187017696-61e7e6c9-c733-4567-a0f4-5d4b8326beec.png)
+
+
