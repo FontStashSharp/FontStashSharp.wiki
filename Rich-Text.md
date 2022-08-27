@@ -85,5 +85,19 @@ It would render following:
 
 ![image](https://user-images.githubusercontent.com/1057289/187035114-ae89696a-9bbf-45ee-96cc-6496f4d5610f.png)
 
+### Commands '/v' and '/vd'
+Command '/v[_offset_]' sets the vertical offset in pixels. Command '/vd' sets it back to zero.
+
+If we pass the following text to RichTextLayout:
+```
+E=mc/v[-8]2/n/vdMass–energy equivalence.
+```
+
+It would render following:
+
+![image](https://user-images.githubusercontent.com/1057289/187046648-aa99d4d3-2add-42da-9210-59d57b171fd9.png)
+
+
+
 
 
