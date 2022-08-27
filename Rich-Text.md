@@ -3,15 +3,15 @@ FontStashSharp supports simple rich text functionality through special class Ric
 
 The following code demonstrates it's basic usage with text that has one simple command '/n'(line break):
 ```c#
-  var rtl = new RichTextLayout
-  {
-    Font = fontSystem.GetFont(32), // fontSystem is default Arial
-    Text = "First line./nSecond line.",
-  };
+var rtl = new RichTextLayout
+{
+  Font = fontSystem.GetFont(32), // fontSystem is default Arial
+  Text = "First line./nSecond line.",
+};
 ```
 Now it could be rendered using following code:
 ```c#
-  _formattedText.Draw(_spriteBatch, position, Color.White);
+_formattedText.Draw(_spriteBatch, position, Color.White);
 ```
 Which would result in this:
 
@@ -41,11 +41,48 @@ Command '/cd' changes the color back to the default, one that is passed to the R
 
 I.e. if we pass the following text to RichTextLayout: 
 ```
-  This is /c[red]colored /c[#00f0fa]ext, /cdcolor could be set either /c[lightGreen]by name or /c[#fa9000ff]by hex code.
+This is /c[red]colored /c[#00f0fa]ext, /cdcolor could be set either /c[lightGreen]by name or /c[#fa9000ff]by hex code.
 ```
 
 It would render this(if the default color passed to RichTextLayout.Draw is white):
 
 ![image](https://user-images.githubusercontent.com/1057289/187017865-5f61bd6c-6686-4970-9975-b07a9940df81.png)
+
+### Commands '/c' and 'fd'
+Command '/f[_fontString_]' changes the current font. The '_fontString_' argument should be parsed by the developer. That is archieved by implementing a handler function that accepts string argument and returns value of type SpriteFontBase. The function should be assigned to static property RichTextDefaults.FontResolver.
+
+I.e. following code implements the font resolver - that parses the font file name and size separated by the comma - and creates the font:
+```c#
+RichTextDefaults.FontResolver = p =>
+{
+        // Parse font name and size
+	var args = p.Split(',');
+	var fontName = args[0].Trim();
+	var fontSize = int.Parse(args[1].Trim());
+
+	// _fontCache is field of type Dictionary<string, FontSystem>
+	// It is used to cache fonts
+	FontSystem fontSystem;
+	if (!_fontCache.TryGetValue(fontName, out fontSystem))
+	{
+                // Load and cache the font system
+		fontSystem = new FontSystem();
+		fontSystem.AddFont(File.ReadAllBytes(@$"C:\Windows\Fonts\{fontName}"));
+		_fontCache[fontName] = fontSystem;
+	}
+
+        // Return the required font
+	return fontSystem.GetFont(fontSize);
+};
+```
+
+Now if we pass the following text to RichTextLayout:
+```
+Text in default font./n/f[arialbd.ttf, 24]Bold and smaller font. /f[ariali.ttf, 48]Italic and larger font./n/fdBack to the default font.
+```
+
+It would render following:
+![image](https://user-images.githubusercontent.com/1057289/187035114-ae89696a-9bbf-45ee-96cc-6496f4d5610f.png)
+
 
 
