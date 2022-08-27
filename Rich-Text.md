@@ -82,6 +82,7 @@ Text in default font./n/f[arialbd.ttf, 24]Bold and smaller font. /f[ariali.ttf, 
 ```
 
 It would render following:
+
 ![image](https://user-images.githubusercontent.com/1057289/187035114-ae89696a-9bbf-45ee-96cc-6496f4d5610f.png)
 
 
