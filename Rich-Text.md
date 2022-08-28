@@ -124,7 +124,7 @@ RichTextDefaults.ImageResolver = p =>
 };
 ```
 
-If we pass the following text to RichTextLayout:
+Now if we pass the following text to RichTextLayout:
 ```
 A small tree: /i[mangrove1.png]
 ```
