@@ -142,7 +142,19 @@ It would render this:
 
 ![image](https://user-images.githubusercontent.com/1057289/187050712-bd9d69fe-29ad-42fd-99e6-f9fb63601f78.png)
 
+### Word Wrapping
+If you set RichTextLayout.Width to some value, then the text would be word-wrapped accordingly.
 
+I.e. if we pass following text:
+```
+This is the first line. This is the second line. This is the third line.
+```
 
+And set RichTextLayout.Width to 300.
 
+Following would be rendered:
 
+![image](https://user-images.githubusercontent.com/1057289/187061472-845f05cd-f114-4e1c-b979-186018a9c4b0.png)
+
+### Sample
+[See the sample ](https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.RichText)
