@@ -157,4 +157,4 @@ Following would be rendered:
 ![image](https://user-images.githubusercontent.com/1057289/187061472-845f05cd-f114-4e1c-b979-186018a9c4b0.png)
 
 ### Sample
-[See the sample ](https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.RichText)
+https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.RichText
