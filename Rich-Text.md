@@ -67,7 +67,7 @@ RichTextDefaults.FontResolver = p =>
 	{
                 // Load and cache the font system
 		fontSystem = new FontSystem();
-		fontSystem.AddFont(File.ReadAllBytes(@$"C:\Windows\Fonts\{fontName}"));
+		fontSystem.AddFont(File.ReadAllBytes(Path.Combine(@"C:\Windows\Fonts", fontName)));
 		_fontCache[fontName] = fontSystem;
 	}
 
@@ -112,7 +112,7 @@ RichTextDefaults.ImageResolver = p =>
 	// it is used to cache textures
 	if (!_textureCache.TryGetValue(p, out texture))
 	{
-		using (var stream = File.OpenRead(@"D:\Temp\DCSSTiles\dngn\trees\" + p))
+		using (var stream = File.OpenRead(Path.Combine(@"D:\Temp\DCSSTiles\dngn\trees\", p)))
 		{
 			texture = Texture2D.FromStream(GraphicsDevice, stream);
 		}
