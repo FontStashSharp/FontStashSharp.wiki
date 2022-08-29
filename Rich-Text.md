@@ -11,7 +11,7 @@ var rtl = new RichTextLayout
 ```
 Now it could be rendered using following code:
 ```c#
-_formattedText.Draw(_spriteBatch, position, Color.White);
+rtl.Draw(_spriteBatch, position, Color.White);
 ```
 Which would result in this:
 
