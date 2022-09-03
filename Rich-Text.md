@@ -31,6 +31,9 @@ Name|Description|Examples
 /i[_imageString_]|Inserts an image|/i[image.png]
 /n|Line break|
 /s[_size_]|Insert a space with size specified in pixels|/s[100]
+/tu|Set text style to underline|
+/ts|Set text style to strikethrough|
+/td|Set text style to default|
 /v[_offset_]|Sets the vertical offset in pixels|/v[-10]
 /vd|Sets the vertical offset to zero|
 
