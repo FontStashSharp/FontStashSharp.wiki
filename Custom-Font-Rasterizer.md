@@ -5,40 +5,24 @@ Additional rasterizers are available in the separate assemblies: [FontStashSharp
 
 ### Using FontStashSharp.Rasterizers.FreeType
 1. Add reference to [FontStashSharp.Rasterizers.FreeType](https://www.nuget.org/packages/FontStashSharp.Rasterizers.FreeType/)
-2. Update the FontSystem creation code like this:
+2. Add following code before the creation of FontSystems:
 ```c#
-  FontSystemSettings fontSettings = new FontSystemSettings
-  {
-    FontLoader = new FreeTypeLoader()
-  };
-
-  FontSystem fontSystem = new FontSystem(fontSettings);
+FontSystemDefaults.FontLoader = new FreeTypeLoader();
 ```
 3. You might also need to explicitly specify the platform bitness, since the rasterizer uses the native lib.
 
 ### Using FontStashSharp.Rasterizers.SixLabors.Fonts
 1. Add reference to [FontStashSharp.Rasterizers.SixLabors.Fonts](https://www.nuget.org/packages/FontStashSharp.Rasterizers.SixLabors.Fonts/)
-2. Update the FontSystem creation code like this:
+2. Add following code before the creation of FontSystems:
 ```c#
-  FontSystemSettings fontSettings = new FontSystemSettings
-  {
-    FontLoader = new SixLaborsFontLoader()
-  };
-
-  FontSystem fontSystem = new FontSystem(fontSettings);
+FontSystemDefaults.FontLoader = new SixLaborsFontLoader();
 ```
-
 ### Using Custom Font Rasterizers
 It's possible to use custom rasterizer instead by implementing [IFontLoader](https://github.com/rds1983/FontStashSharp/blob/main/src/FontStashSharp/Interfaces/IFontLoader.cs) interface.
 
-The implementation should be passed to the FontSystemSettings then using following code:
+The implementation should be passed to the FontSystemDefaults before the creation of FontSystems:
 ```c#
-  FontSystemSettings fontSettings = new FontSystemSettings
-  {
-    FontLoader = new MyFontLoader()
-  };
-
-  FontSystem fontSystem = new FontSystem(fontSettings);
+FontSystemDefaults.FontLoader = new MyFontLoader();
 ```
 
 The [FontStashSharp.Samples.CustomRasterizers sample](https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.CustomRasterizers) demonstrates usage of 3 font rasterizers: StbTrueTypeSharp(default), FreeType and SixLabors.Fonts.
