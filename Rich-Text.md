@@ -141,7 +141,7 @@ It would render following:
 
 Images take into account '/v' command, but ignore '/c' command. Hence if pass following text:
 ```
-A small /c[red]tree: /v[8]/i[mangrove1.png]
+A small /c[red]tree: /v8/i[mangrove1.png]
 ```
 
 It would render this:
