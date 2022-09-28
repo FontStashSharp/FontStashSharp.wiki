@@ -26,4 +26,4 @@ FontSystemDefaults.FontLoader = new MyFontLoader();
 ```
 
 The [FontStashSharp.Samples.CustomRasterizers sample](https://github.com/rds1983/FontStashSharp/tree/main/samples/FontStashSharp.Samples.CustomRasterizers) demonstrates usage of 3 font rasterizers: StbTrueTypeSharp(default), FreeType and SixLabors.Fonts.
-[[images/CustomRasterizers.png]]
+![image](https://user-images.githubusercontent.com/1057289/192866793-32f38618-b6ad-471c-bb89-4d005a281fc5.png)
