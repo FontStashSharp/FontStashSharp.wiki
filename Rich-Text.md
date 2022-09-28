@@ -26,15 +26,18 @@ Name|Description|Examples
 //|Symbol '/'|
 /c[_color_]|Changes the current color|/c[red] or /c[#ff123456]
 /cd|Changes the current color back to default(one that is passed to the RichTextLayout.Draw method)|
+/eb[_effectAmount]|Turns on the blurry text effect. If amount parameter is ommited, then effect amount is set to 1 by default.|/eb or /eb2 or /eb[2]
+/es[_effectAmount]|Turns on the stroked text effect. If amount parameter is ommited, then effect amount is set to 1 by default.|/es or /es2 or /es[2]
+/ed|Turns off the text effect|
 /f[_fontString_]|Changes the current font|/f[arialbd.ttf,32]
 /fd|Changes the current font to default(RichTextLayout.Font)|
 /i[_imageString_]|Inserts an image|/i[image.png]
 /n|Line break|
-/s[_size_]|Insert a space with size specified in pixels|/s[100]
+/s[_size_]|Insert a space with size specified in pixels|/s100 or /s[100]
 /tu|Sets text style to underline|
 /ts|Sets text style to strikethrough|
 /td|Sets text style to default|
-/v[_offset_]|Sets the vertical offset in pixels|/v[-10]
+/v[_offset_]|Sets the vertical offset in pixels|/v-10 or /v[-10]
 /vd|Sets the vertical offset to zero|
 
 ### Commands '/c' and '/cd'
