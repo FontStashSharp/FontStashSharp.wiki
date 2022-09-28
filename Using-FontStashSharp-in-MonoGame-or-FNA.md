@@ -95,26 +95,21 @@ It would render following:
 [[images/screenshot2.png]]
 
 ## Blurry and Stroked Text
-If you want to draw blurry text, specify blur amount during the creation of the font system:
+If you want to draw blurry text, pass the corresponding parameter to the method DrawText.
+I.e.
 ```c#
-    var settings = new FontSystemSettings
-    {
-      Effect = FontSystemEffect.Blurry,
-      EffectAmount = 1,
-    };
-    _fontSystem = new FontSystem(settings);
+_spriteBatch.DrawString(_font, "The quick いろは brown\nfox にほへ jumps over\nt🙌h📦e l👏a👏zy dog", new Vector2(0, 80), Color.Yellow, 
+  effect: FontSystemEffect.Blurry, effectAmount: 1);
 ```
+
 It would render following:
 [[images/screenshot3.png]]
 
-Similarly stroke amount could be specified:
+The stroke effect could be renderered similar way:
 ```c#
-    var settings = new FontSystemSettings
-    {
-      Effect = FontSystemEffect.Stroked,
-      EffectAmount = 1,
-    };
-    _fontSystem = new FontSystem(settings);
+_spriteBatch.DrawString(_font, "The quick いろは brown\nfox にほへ jumps over\nt🙌h📦e l👏a👏zy dog", new Vector2(0, 80), Color.Yellow, 
+  effect: FontSystemEffect.Stroked, effectAmount: 1);
 ```
+
 It would render following:
 [[images/screenshot4.png]]
