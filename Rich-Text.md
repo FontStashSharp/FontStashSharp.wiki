@@ -3,7 +3,7 @@ FontStashSharp supports simple rich text functionality through special class Ric
 
 The following code demonstrates it's basic usage with text that has one simple command '/n'(line break):
 ```c#
-var rtl = new RichTextLayout
+RichTextLayout rtl = new RichTextLayout
 {
   Font = fontSystem.GetFont(32), // fontSystem is default Arial
   Text = "First line./nSecond line.",
