@@ -162,5 +162,20 @@ Following would be rendered:
 
 ![image](https://user-images.githubusercontent.com/1057289/187061472-845f05cd-f114-4e1c-b979-186018a9c4b0.png)
 
+### Auto Ellipsis
+The ellipsis could be added to the end of the text, if it doesnt fit the specified dimensions.
+This feature is used when both RichTextLayout.Width and RichTextLayout.Height are set. And RichTextLayout.AutoEllipsisMethod is set to either Word or Character. Also RichTextLayout.AutoEllipsisString determines the string to use as the ellipsis.
+
+If in the above example we set Width to 250 and Height to 100. And AutoEllipsisMethod is set to Character, then the following would be rendered:
+
+![image](https://github.com/FontStashSharp/FontStashSharp/assets/1057289/66a2718d-2433-408b-881f-eca51dec2a6d)
+
+If AutoEllipsisMethod is set to Word, then following:
+
+![image](https://github.com/FontStashSharp/FontStashSharp/assets/1057289/3892f659-596d-4598-a0b6-2599b8154399)
+
+
+
+
 ### Sample
 https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.RichText
