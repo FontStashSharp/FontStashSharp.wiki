@@ -18,7 +18,7 @@ FontSystemDefaults.FontLoader = new FreeTypeLoader();
 FontSystemDefaults.FontLoader = new SixLaborsFontLoader();
 ```
 ### Using Custom Font Rasterizers
-It's possible to use custom rasterizer instead by implementing [IFontLoader](https://github.com/rds1983/FontStashSharp/blob/main/src/FontStashSharp/Interfaces/IFontLoader.cs) interface.
+It's possible to use custom rasterizer instead by implementing [IFontLoader](https://github.com/FontStashSharp/FontStashSharp.Base/blob/main/src/FontStashSharp.Base/IFontLoader.cs) interface.
 
 The implementation should be passed to the FontSystemDefaults before the creation of FontSystems:
 ```c#
