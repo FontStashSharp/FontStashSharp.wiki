@@ -1,6 +1,6 @@
 # Adding Reference
 There's engine agnostic version of FontStashStash available at nuget:
-https://www.nuget.org/packages/FontStashSharp/
+https://www.nuget.org/packages/FontStashSharp.PlatformAgnostic/
 
 # Usage
 In order to use FontStashSharp you need to provide an implementation for any of two interfaces: 
