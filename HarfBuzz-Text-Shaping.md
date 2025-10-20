@@ -12,5 +12,4 @@ Now, it'll render HarfBuzz shaped text.
 Following samples demonstrate this feature:
 [MonoGame/FNA sample](https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.HarfBuzz)
 [Silk.NET sample](https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.Silk.NET.HarfBuzz)
-
-<img width="2102" height="932" alt="image" src="https://github.com/user-attachments/assets/bc5a69b8-7f4f-438e-a35f-53de80b55722" />
+<img width="1920" height="832" alt="image" src="https://github.com/user-attachments/assets/15eca92e-7e4e-45f9-a743-a3a093b14222" />
