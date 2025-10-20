@@ -9,6 +9,7 @@ settings.TextShaper = new HarfBuzzTextShaper();
 fontSystem = new FontSystem(settings);
 ```
 Now, it'll render HarfBuzz shaped text.
+
 Following samples demonstrate this feature:
 
 [MonoGame/FNA sample](https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.HarfBuzz)
