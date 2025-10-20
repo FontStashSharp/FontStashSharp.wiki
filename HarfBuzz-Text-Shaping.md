@@ -10,7 +10,7 @@ settings.TextShaper = new HarfBuzzTextShaper();
 
 fontSystem = new FontSystem(settings);
 ```
-Now, it'll render HarfBuzz shaped text.
+Now, that `fontSystem` will render HarfBuzz shaped text.
 
 Following samples demonstrate this feature:
 
