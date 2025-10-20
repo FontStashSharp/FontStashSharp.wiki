@@ -12,7 +12,7 @@ fontSystem = new FontSystem(settings);
 ```
 Now, that `fontSystem` will render HarfBuzz shaped text.
 
-Following samples demonstrate this feature:
+Following samples demonstrate the feature:
 
 [MonoGame/FNA sample](https://github.com/FontStashSharp/FontStashSharp/tree/main/samples/FontStashSharp.Samples.HarfBuzz)
 
