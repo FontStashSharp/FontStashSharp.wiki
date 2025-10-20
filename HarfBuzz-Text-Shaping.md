@@ -1,4 +1,6 @@
-In order to enable the HarfBuzz Text Shaping, add reference to the following package:
+HarfBuzz text shaping is required to properly render some languages such as Hindi or Arabic.
+
+In order to enable it, add reference to the following package:
 https://www.nuget.org/packages/FontStashSharp.TextShapers.HarfBuzz
 
 Then create the FontSystem using following code:
