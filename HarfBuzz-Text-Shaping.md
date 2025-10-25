@@ -11,6 +11,7 @@ settings.TextShaper = new HarfBuzzTextShaper();
 fontSystem = new FontSystem(settings);
 ```c#
 Now, that `fontSystem` will render HarfBuzz shaped text.
+```
 
 If you want to enable HarfBuzz text shaping for all the text rendering, add following line somewhere in the beginning of the application:
 ```c#
